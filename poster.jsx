@@ -46,6 +46,7 @@ const Poster = () => {
                         <p className="poster-subtitle text-xl font-bold text-slate-400 mt-2 tracking-wide uppercase">
                             Relational Coordination &bull; Zero Point Survey
                         </p>
+                        <p className="text-sm font-bold text-slate-400">Educational aid to support, not replace, clinical judgement.</p>
                     </div>
                     </div>
                     <div className="text-right hidden md:block">
@@ -56,7 +57,7 @@ const Poster = () => {
 
                 <div className="poster-body flex grow overflow-hidden">
                     
-                    {/* LEFT SIDEBAR: ZERO POINT SURVEY (22%) */}
+                    {/* LEFT SIDEBAR: ZERO POINT SURVEY (24%) */}
                     <div className="poster-sidebar w-[24%] bg-dark-slate p-6 flex flex-col z-20 relative shadow-2xl">
                         <h2 className="text-white font-display text-2xl uppercase mb-6 border-b border-slate-600 pb-4">
                             <span className="text-nhs-blue">Zero Point</span> Survey
@@ -87,7 +88,7 @@ const Poster = () => {
                         </div>
                     </div>
 
-                    {/* MAIN CONTENT: 6 STEP PROTOCOL (78%) */}
+                    {/* MAIN CONTENT: 6 STEP PROTOCOL (76%) */}
                     <div className="poster-main w-[76%] bg-slate-50 p-6 md:p-8 flex flex-col relative">
                         
                         {/* Background Watermark */}
