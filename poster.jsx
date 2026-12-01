@@ -49,8 +49,8 @@ const Poster = () => {
                     </div>
                     </div>
                     <div className="text-right hidden md:block">
-                        <div className="text-sm font-bold text-slate-400">PURDY ET AL. (2020)</div>
-                        <div className="text-sm font-bold text-slate-500">UK EM PROTOCOL</div>
+                        <div className="text-sm font-bold text-slate-400">STEP UP: REID ET AL. (2018)</div>
+                        <div className="text-sm font-bold text-slate-500">TEAM BRIEF: PURDY ET AL. (2020)</div>
                     </div>
                 </header>
 
@@ -59,14 +59,14 @@ const Poster = () => {
                     {/* LEFT SIDEBAR: ZERO POINT SURVEY (22%) */}
                     <div className="poster-sidebar w-[24%] bg-dark-slate p-6 flex flex-col z-20 relative shadow-2xl">
                         <h2 className="text-white font-display text-2xl uppercase mb-6 border-b border-slate-600 pb-4">
-                            <span className="text-nhs-blue">Pre-Brief</span> Check
+                            <span className="text-nhs-blue">Zero Point</span> Survey
                         </h2>
                         
                         <div className="poster-steps flex flex-col justify-center h-full pb-12">
                             <StepUpItem letter="S" title="Self" sub="Ready?" />
                             <StepUpItem letter="T" title="Team" sub="The Briefing" isTeam={true} />
                             <StepUpItem letter="E" title="Env" sub="Kit Check" />
-                            <StepUpItem letter="P" title="Patient" sub="Pre-Alert" />
+                            <StepUpItem letter="P" title="Patient" sub="Primary Survey" />
                             <StepUpItem letter="U" title="Update" sub="Mental Model" />
                             <StepUpItem letter="P" title="Priority" sub="First 10 mins" />
                         </div>
@@ -165,11 +165,11 @@ const Poster = () => {
                                 <div className="mt-auto relative z-10 space-y-4">
                                      <div className="bg-red-50 p-4 rounded-xl border-l-4 border-alert-red">
                                         <p className="text-sm font-bold text-red-800 uppercase mb-1">Airway Failure?</p>
-                                        <p className="text-2xl font-bold text-dark-slate">"SAD <span className="text-slate-400 text-lg mx-1">&rarr;</span> Scalpel"</p>
+                                        <p className="text-2xl font-bold text-dark-slate">"SAD <span className="text-slate-400 text-lg mx-1">&rarr;</span> Facemask <span className="text-slate-400 text-lg mx-1">&rarr;</span> FONA"</p>
                                     </div>
                                     <div className="bg-red-50 p-4 rounded-xl border-l-4 border-alert-red">
                                         <p className="text-sm font-bold text-red-800 uppercase mb-1">Lose Output?</p>
-                                        <p className="text-2xl font-bold text-dark-slate">"CPR <span className="text-slate-400 text-lg mx-1">&rarr;</span> Thoracotomy"</p>
+                                        <p className="text-2xl font-bold text-dark-slate">"Treat HOTT <span className="text-slate-400 text-lg mx-1">&rarr;</span> Thoracotomy"</p>
                                     </div>
                                 </div>
                             </div>
