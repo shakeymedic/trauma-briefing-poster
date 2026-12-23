@@ -10,12 +10,12 @@ const Icon = ({ name, className, size = 24 }) => {
 // Component for Zero Point Survey Items
 const StepUpItem = ({ letter, title, icon, isTeam, sub }) => (
     <div className={`relative flex items-center gap-4 p-4 rounded-xl mb-3 transition-all ${isTeam ? 'bg-white text-dark-slate shadow-xl scale-105 z-20 border-l-8 border-nhs-blue' : 'text-slate-400 border border-slate-700/50'}`}>
-        <div className={`font-display text-4xl w-12 text-center ${isTeam ? 'text-nhs-blue' : 'text-slate-500'}`}>
+        <div className={`font-display text-4xl w-12 text-center ${isTeam ? 'text-nhs-blue' : 'text-slate-400'}`}>
             {letter}
         </div>
         <div className="flex flex-col">
             <span className="font-display uppercase tracking-wider text-lg leading-none">{title}</span>
-            <span className={`text-xs font-bold uppercase mt-1 ${isTeam ? 'text-nhs-blue' : 'text-slate-500'}`}>{sub}</span>
+            <span className={`text-xs font-bold uppercase mt-1 ${isTeam ? 'text-nhs-blue' : 'text-slate-400'}`}>{sub}</span>
         </div>
         
         {/* Visual Connection Line for TEAM */}
@@ -41,7 +41,7 @@ const Poster = () => {
                     <img src="https://raw.githubusercontent.com/shakeymedic/wmem/main/emevidence_logo.png" alt="EM Evidence logo" width="64" height="64" style={{ height: '64px', width: '64px', flexShrink: 0, objectFit: 'contain' }} onError={(e) => { e.currentTarget.style.display = 'none'; }} />
                     <div>
                         <h1 className="poster-title font-display text-7xl uppercase tracking-tighter leading-[0.9]">
-                            Trauma <span className="text-nhs-blue">Brief</span>
+                            Trauma <span className="text-nhs-blue bg-white rounded-lg px-3 inline-block">Brief</span>
                         </h1>
                         <p className="poster-subtitle text-xl font-bold text-slate-400 mt-2 tracking-wide uppercase">
                             Relational Coordination &bull; Zero Point Survey
@@ -51,7 +51,7 @@ const Poster = () => {
                     </div>
                     <div className="text-right hidden md:block">
                         <div className="text-sm font-bold text-slate-400">STEP UP: REID ET AL. (2018)</div>
-                        <div className="text-sm font-bold text-slate-500">TEAM BRIEF: PURDY ET AL. (2020)</div>
+                        <div className="text-sm font-bold text-slate-400">TEAM BRIEF: PURDY ET AL. (2020)</div>
                     </div>
                 </header>
 
@@ -60,7 +60,7 @@ const Poster = () => {
                     {/* LEFT SIDEBAR: ZERO POINT SURVEY (24%) */}
                     <div className="poster-sidebar w-[24%] bg-dark-slate p-6 flex flex-col z-20 relative shadow-2xl">
                         <h2 className="text-white font-display text-2xl uppercase mb-6 border-b border-slate-600 pb-4">
-                            <span className="text-nhs-blue">Zero Point</span> Survey
+                            <span className="text-nhs-blue bg-white rounded px-2 inline-block">Zero Point</span> Survey
                         </h2>
                         
                         <div className="poster-steps flex flex-col justify-center h-full pb-12">
@@ -142,7 +142,7 @@ const Poster = () => {
                                 </div>
 
                                 <h3 className="font-display text-4xl uppercase mb-2 relative z-10">Plan A</h3>
-                                <p className="text-blue-200 font-bold uppercase tracking-widest text-sm mb-6">What We Expect</p>
+                                <p className="text-blue-100 font-bold uppercase tracking-widest text-sm mb-6">What We Expect</p>
 
                                 <div className="mt-auto relative z-10 bg-white/10 backdrop-blur-sm p-5 rounded-xl border border-white/20">
                                     <div className="flex items-start gap-3 mb-4">
